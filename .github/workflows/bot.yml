@@ -1,8 +1,10 @@
 name: Haber botu
 
+# Asil tetikleyici Cloudflare Worker (5 dakikada bir workflow_dispatch).
+# GitHub'in kendi zamanlamasi yedek olarak duruyor.
 on:
   schedule:
-    - cron: "*/5 * * * *"   # ~5 dakikada bir: haberleri topla, numaralara cevap ver, 09:00'da liste gonder
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -17,16 +19,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
+      # Durum (state dali) yuklenemezse bot BOS durumla baslamasin: listeyi ikinci kez
+      # gonderebilir ve kayitlari silebilir. GitHub'in gecici hatalari icin birkac kez dene.
       - name: Durumu yukle (state dali)
-        uses: actions/checkout@v4
-        continue-on-error: true
-        with:
-          ref: state
-          path: state
+        id: load
+        run: |
+          for i in 1 2 3 4 5; do
+            rm -rf state
+            git clone -q --depth 1 --branch state \
+              "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state && exit 0
+            echo "Durum yuklenemedi (deneme $i), bekleniyor..."
+            sleep $((i * 10))
+          done
+          echo "::error::Durum 5 denemede yuklenemedi"
+          exit 1
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -39,15 +49,23 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python bot.py
 
+      # Bot yarida kalsa bile (ornegin liste gonderilirken) durumu kaydet; ama sadece
+      # durum basariyla yuklendiyse. GitHub'in gecici hatalari icin birkac kez dene.
       - name: Durumu kaydet
-        if: always()
+        if: always() && steps.load.outcome == 'success'
         run: |
-          mkdir -p state && cd state
+          cd state
           rm -rf .git
           git init -q -b state
           git add -A
           git -c user.name="haber-botu" -c user.email="haber-botu@users.noreply.github.com" commit -qm "durum" || exit 0
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state
+          for i in 1 2 3 4 5; do
+            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state && exit 0
+            echo "Durum kaydedilemedi (deneme $i), bekleniyor..."
+            sleep $((i * 10))
+          done
+          echo "::error::Durum 5 denemede kaydedilemedi"
+          exit 1
 
       - name: Zamanlamayi canli tut (60 gun kurali)
         run: |

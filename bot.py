@@ -108,16 +108,44 @@ class Telegram:
         self.base = f"https://api.telegram.org/bot{token}"
         self.chat_id = str(chat_id)
 
-    def send(self, text: str) -> None:
-        for part in chunks(text):
-            payload = {"chat_id": self.chat_id, "text": part, "link_preview_options": {"is_disabled": True}}
-            for _ in range(3):
+    def send_part(self, part: str) -> None:
+        """Tek bir mesaj gonderir; baglanti kopmasi, 429 ve 5xx hatalarinda bekleyip tekrar dener."""
+        payload = {"chat_id": self.chat_id, "text": part, "link_preview_options": {"is_disabled": True}}
+        for attempt in range(5):
+            try:
                 r = requests.post(f"{self.base}/sendMessage", json=payload, timeout=30)
-                if r.status_code != 429:  # 429 = hiz siniri, bekleyip tekrar dene
-                    break
+            except requests.RequestException as exc:
+                if attempt == 4:
+                    raise
+                print(f"[uyari] Telegram baglantisi koptu ({exc}), tekrar deneniyor", file=sys.stderr)
+                time.sleep(5 * (attempt + 1))
+                continue
+            if r.status_code == 429:  # hiz siniri
                 time.sleep(r.json().get("parameters", {}).get("retry_after", 5) + 1)
+                continue
+            if r.status_code >= 500 and attempt < 4:
+                time.sleep(5 * (attempt + 1))
+                continue
             r.raise_for_status()
             time.sleep(0.4)
+            return
+        r.raise_for_status()
+
+
+def flush_outbox(tg: Telegram, state: dict) -> None:
+    """Gonderilmeyi bekleyen liste parcalarini sirayla yollar; her parcadan sonra durumu kaydeder.
+    Yarida kesilirse kalan parcalar bir sonraki calismada gonderilir (ayni liste iki kez gitmez)."""
+    outbox = state.get("outbox") or []
+    while outbox:
+        try:
+            tg.send_part(outbox[0])
+        except requests.RequestException as exc:
+            print(f"[uyari] Liste parcasi gonderilemedi, sonraki turda denenecek: {exc}", file=sys.stderr)
+            break
+        outbox.pop(0)
+        state["outbox"] = outbox
+        save("state.json", state)
+    state["outbox"] = outbox
 
 
 # ---------------------------------------------------------------- akis toplama
@@ -220,12 +248,17 @@ def send_digest(tg: Telegram, state: dict, pending: list[dict]) -> None:
     else:
         lines.append("Haberi okumak için numarasını yaz (örn: 5 ya da 3 12 40).")
 
-    tg.send("\n".join(lines))
+    # Once listeyi ve durumu kaydet, sonra gonder: gonderim yarida kalirsa
+    # kalan parcalar sonraki turda yollanir, liste bastan tekrar gitmez.
     save("digest.json", {"sent_at": end.isoformat(), "items": numbered})
     state["last_digest_at"] = now_utc().isoformat()
     state["last_digest_date"] = end.date().isoformat()
+    state["outbox"] = (state.get("outbox") or []) + chunks("\n".join(lines))
     pending.clear()
-    print(f"Liste gonderildi: {n} haber")
+    save("state.json", state)
+    save("pending.json", pending)
+    flush_outbox(tg, state)
+    print(f"Liste hazirlandi: {n} haber, gonderilmeyi bekleyen parca: {len(state['outbox'])}")
 
 
 # ---------------------------------------------------------------- ana akis
@@ -235,6 +268,9 @@ def main() -> int:
     state = load("state.json", {})
     state.setdefault("last_digest_at", (now_utc() - timedelta(hours=24)).isoformat())
     pending = load("pending.json", [])
+
+    # 0) Onceki turda yarida kalan liste parcalari varsa once onlari gonder
+    flush_outbox(tg, state)
 
     # 1) Akislari topla
     pending = collect(state, pending)
