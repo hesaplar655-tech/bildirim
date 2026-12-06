@@ -1,0 +1,1391 @@
+{
+ "sent_at": "2026-12-06T09:00:19.259475+03:00",
+ "items": {
+  "1": {
+   "source": "Reuters",
+   "title": "WTY.MU",
+   "url": "https://www.reuters.com/markets/companies/WTY.MU/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-06T01:09:38+00:00"
+  },
+  "2": {
+   "source": "Reuters",
+   "title": "US defense chief presses for massive Pentagon spending boost",
+   "url": "https://www.reuters.com/business/aerospace-defense/us-defense-chief-presses-massive-pentagon-spending-boost-2026-12-06/",
+   "desc": "",
+   "published": "2026-12-06T00:25:18+00:00"
+  },
+  "3": {
+   "source": "Reuters",
+   "title": "ANGO.N",
+   "url": "https://www.reuters.com/markets/companies/ANGO.N/profile/",
+   "desc": "",
+   "published": "2026-12-06T00:17:48+00:00"
+  },
+  "4": {
+   "source": "Reuters",
+   "title": "Britain has its work cut out to deal with Russian misinformation, UK spy chief says",
+   "url": "https://www.reuters.com/business/media-telecom/britain-has-its-work-cut-out-deal-with-russian-misinformation-uk-spy-chief-says-2026-12-06/",
+   "desc": "",
+   "published": "2026-12-06T00:09:04+00:00"
+  },
+  "5": {
+   "source": "Reuters",
+   "title": "NRDS.OQ",
+   "url": "https://www.reuters.com/markets/companies/NRDS.OQ/key-metrics/management-effectiveness/",
+   "desc": "",
+   "published": "2026-12-05T23:10:23+00:00"
+  },
+  "6": {
+   "source": "Reuters",
+   "title": "LMT.BN",
+   "url": "https://www.reuters.com/markets/companies/LMT.BN/key-metrics/",
+   "desc": "",
+   "published": "2026-12-05T23:03:36+00:00"
+  },
+  "7": {
+   "source": "Reuters",
+   "title": "TMOHF.PK",
+   "url": "https://www.reuters.com/markets/companies/TMOHF.PK/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T22:45:20+00:00"
+  },
+  "8": {
+   "source": "Reuters",
+   "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
+   "url": "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T22:30:34+00:00"
+  },
+  "9": {
+   "source": "Reuters",
+   "title": "SANN.s",
+   "url": "https://www.reuters.com/markets/companies/SANN.s/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T20:47:16+00:00"
+  },
+  "10": {
+   "source": "Reuters",
+   "title": "YLWDF.PK",
+   "url": "https://www.reuters.com/markets/companies/YLWDF.PK/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T19:43:41+00:00"
+  },
+  "11": {
+   "source": "Reuters",
+   "title": "WDO.GO",
+   "url": "https://www.reuters.com/markets/companies/WDO.GO/key-metrics/income-statement/",
+   "desc": "",
+   "published": "2026-12-05T19:37:54+00:00"
+  },
+  "12": {
+   "source": "Reuters",
+   "title": "mejhy.pk",
+   "url": "https://www.reuters.com/markets/companies/mejhy.pk/profile/",
+   "desc": "",
+   "published": "2026-12-05T19:15:16+00:00"
+  },
+  "13": {
+   "source": "Reuters",
+   "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T18:45:44+00:00"
+  },
+  "14": {
+   "source": "Reuters",
+   "title": "WSBF.PH",
+   "url": "https://www.reuters.com/markets/companies/WSBF.PH/key-metrics/financial-strength/",
+   "desc": "",
+   "published": "2026-12-05T18:25:29+00:00"
+  },
+  "15": {
+   "source": "Reuters",
+   "title": "COTGF.PK",
+   "url": "https://www.reuters.com/markets/companies/COTGF.PK/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T18:12:29+00:00"
+  },
+  "16": {
+   "source": "Reuters",
+   "title": "MAT.SG",
+   "url": "https://www.reuters.com/markets/companies/MAT.SG/key-metrics/income-statement/",
+   "desc": "",
+   "published": "2026-12-05T18:08:09+00:00"
+  },
+  "17": {
+   "source": "Reuters",
+   "title": "SMG.PH",
+   "url": "https://www.reuters.com/markets/companies/SMG.PH/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T17:49:23+00:00"
+  },
+  "18": {
+   "source": "Reuters",
+   "title": "9934stat.TW",
+   "url": "https://www.reuters.com/markets/companies/9934stat.TW/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-05T17:14:07+00:00"
+  },
+  "19": {
+   "source": "Reuters",
+   "title": "NLCI.M3",
+   "url": "https://www.reuters.com/markets/companies/NLCI.M3/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T17:05:26+00:00"
+  },
+  "20": {
+   "source": "Reuters",
+   "title": "Mercedes reaches labour deal to secure German sites in cost row",
+   "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T16:46:12+00:00"
+  },
+  "21": {
+   "source": "Reuters",
+   "title": "0KXS.L",
+   "url": "https://www.reuters.com/markets/companies/0KXS.L/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-05T16:42:36+00:00"
+  },
+  "22": {
+   "source": "Reuters",
+   "title": "3021JPY.JPx",
+   "url": "https://www.reuters.com/markets/companies/3021JPY.JPx/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-05T16:16:58+00:00"
+  },
+  "23": {
+   "source": "Reuters",
+   "title": "9903JPY.JPx",
+   "url": "https://www.reuters.com/markets/companies/9903JPY.JPx/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T16:15:09+00:00"
+  },
+  "24": {
+   "source": "Reuters",
+   "title": "5563JPY.JPx",
+   "url": "https://www.reuters.com/markets/companies/5563JPY.JPx/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T15:30:08+00:00"
+  },
+  "25": {
+   "source": "Reuters",
+   "title": "HKTu.TG",
+   "url": "https://www.reuters.com/markets/companies/HKTu.TG/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T15:29:19+00:00"
+  },
+  "26": {
+   "source": "Reuters",
+   "title": "8014JPY.JPx",
+   "url": "https://www.reuters.com/markets/companies/8014JPY.JPx/key-metrics/financial-strength/",
+   "desc": "",
+   "published": "2026-12-05T15:13:54+00:00"
+  },
+  "27": {
+   "source": "Reuters",
+   "title": "CIIN.NS",
+   "url": "https://www.reuters.com/markets/companies/CIIN.NS/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T15:04:59+00:00"
+  },
+  "28": {
+   "source": "Reuters",
+   "title": "EFX.ZY",
+   "url": "https://www.reuters.com/markets/companies/EFX.ZY/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T15:00:42+00:00"
+  },
+  "29": {
+   "source": "Reuters",
+   "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles",
+   "url": "https://www.reuters.com/business/media-telecom/convoy-venezuelan-opposition-leader-machado-targeted-with-stones-bottles-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T14:59:43+00:00"
+  },
+  "30": {
+   "source": "Reuters",
+   "title": "STLNF.PK Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/STLNF.PK/stock-story/",
+   "desc": "",
+   "published": "2026-12-05T14:50:48+00:00"
+  },
+  "31": {
+   "source": "Reuters",
+   "title": "ELUXbSEK.xbo",
+   "url": "https://www.reuters.com/markets/companies/ELUXbSEK.xbo/key-metrics/margins",
+   "desc": "",
+   "published": "2026-12-05T14:48:12+00:00"
+  },
+  "32": {
+   "source": "Reuters",
+   "title": "gmri.ns",
+   "url": "https://www.reuters.com/markets/companies/gmri.ns/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T14:45:28+00:00"
+  },
+  "33": {
+   "source": "Reuters",
+   "title": "KNTE.INx",
+   "url": "https://www.reuters.com/markets/companies/KNTE.INx/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T14:37:44+00:00"
+  },
+  "34": {
+   "source": "Reuters",
+   "title": "BDRP.D",
+   "url": "https://www.reuters.com/markets/companies/BDRP.D/key-metrics/per-share-data/",
+   "desc": "",
+   "published": "2026-12-05T14:35:14+00:00"
+  },
+  "35": {
+   "source": "Reuters",
+   "title": "QGEN.DY",
+   "url": "https://www.reuters.com/markets/companies/QGEN.DY/key-metrics/management-effectiveness/",
+   "desc": "",
+   "published": "2026-12-05T14:25:37+00:00"
+  },
+  "36": {
+   "source": "Reuters",
+   "title": "Bitcoin down 13.8% at $41,399",
+   "url": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T13:15:15+00:00"
+  },
+  "37": {
+   "source": "Reuters",
+   "title": "KGET.PK",
+   "url": "https://www.reuters.com/markets/companies/KGET.PK/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T12:47:07+00:00"
+  },
+  "38": {
+   "source": "Reuters",
+   "title": "DVA.DY",
+   "url": "https://www.reuters.com/markets/companies/DVA.DY/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-05T12:39:29+00:00"
+  },
+  "39": {
+   "source": "Reuters",
+   "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+   "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T12:34:09+00:00"
+  },
+  "40": {
+   "source": "Reuters",
+   "title": "ARYNz.BS",
+   "url": "https://www.reuters.com/markets/companies/ARYNz.BS/key-metrics/income-statement/",
+   "desc": "",
+   "published": "2026-12-05T12:30:17+00:00"
+  },
+  "41": {
+   "source": "Reuters",
+   "title": "198A.JSF",
+   "url": "https://www.reuters.com/markets/companies/198A.JSF/key-metrics/valuation",
+   "desc": "",
+   "published": "2026-12-05T12:28:58+00:00"
+  },
+  "42": {
+   "source": "Reuters",
+   "title": "QNTG.D",
+   "url": "https://www.reuters.com/markets/companies/QNTG.D/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T12:17:27+00:00"
+  },
+  "43": {
+   "source": "Reuters",
+   "title": "World Bank aims to match record $100 billion funding round for poorest nations",
+   "url": "https://www.reuters.com/business/finance/world-bank-aims-match-record-100-billion-funding-round-poorest-nations-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T12:03:36+00:00"
+  },
+  "44": {
+   "source": "Reuters",
+   "title": "Belgium's PM calls coalition budget talks for Monday",
+   "url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T11:24:31+00:00"
+  },
+  "45": {
+   "source": "Reuters",
+   "title": "As crisis bites, Cuba`s endangered sea turtles fend for themselves",
+   "url": "https://www.reuters.com/business/environment/crisis-bites-cubas-endangered-sea-turtles-fend-themselves-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T11:01:37+00:00"
+  },
+  "46": {
+   "source": "Reuters",
+   "title": "Bare-knuckle fighter Magdon dies after collapsing in the ring",
+   "url": "https://www.reuters.com/business/media-telecom/bare-knuckle-fighter-magdon-dies-after-collapsing-ring-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T10:56:10+00:00"
+  },
+  "47": {
+   "source": "Reuters",
+   "title": "Italian health workers protest over funding cuts, staff shortages",
+   "url": "https://www.reuters.com/business/world-at-work/italian-health-workers-protest-over-funding-cuts-staff-shortages-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T10:45:43+00:00"
+  },
+  "48": {
+   "source": "Reuters",
+   "title": "CAC.B Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/CAC.B/stock-story/",
+   "desc": "",
+   "published": "2026-12-05T10:40:31+00:00"
+  },
+  "49": {
+   "source": "Reuters",
+   "title": "Hormuz disruption to delay Qatar's North Field expansion, minister says",
+   "url": "https://www.reuters.com/business/energy/hormuz-disruption-delay-qatars-north-field-expansion-minister-says-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T10:27:43+00:00"
+  },
+  "50": {
+   "source": "Reuters",
+   "title": "IDNT.TA",
+   "url": "https://www.reuters.com/markets/companies/IDNT.TA/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T10:21:25+00:00"
+  },
+  "51": {
+   "source": "Reuters",
+   "title": "AVIVF.PK",
+   "url": "https://www.reuters.com/markets/companies/AVIVF.PK/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T10:16:12+00:00"
+  },
+  "52": {
+   "source": "Reuters",
+   "title": "RIO.L%09",
+   "url": "https://www.reuters.com/markets/companies/RIO.L%09/profile/",
+   "desc": "",
+   "published": "2026-12-05T09:48:52+00:00"
+  },
+  "53": {
+   "source": "Reuters",
+   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+   "url": "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T09:35:43+00:00"
+  },
+  "54": {
+   "source": "Reuters",
+   "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+   "url": "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T09:10:26+00:00"
+  },
+  "55": {
+   "source": "Reuters",
+   "title": "Major Stellantis shareholders reiterate support for CEO, Bloomberg reports",
+   "url": "https://www.reuters.com/business/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports-2026-12-05/",
+   "desc": "",
+   "published": "2026-12-05T08:55:43+00:00"
+  },
+  "56": {
+   "source": "Reuters",
+   "title": "5451JPY.JPx",
+   "url": "https://www.reuters.com/markets/companies/5451JPY.JPx/key-metrics/management-effectiveness/",
+   "desc": "",
+   "published": "2026-12-05T08:21:08+00:00"
+  },
+  "57": {
+   "source": "Reuters",
+   "title": "SARO.B",
+   "url": "https://www.reuters.com/markets/companies/SARO.B/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-05T08:18:34+00:00"
+  },
+  "58": {
+   "source": "Reuters",
+   "title": "BOLD.PH",
+   "url": "https://www.reuters.com/markets/companies/BOLD.PH/key-metrics/growth/",
+   "desc": "",
+   "published": "2026-12-05T08:13:31+00:00"
+  },
+  "59": {
+   "source": "Reuters",
+   "title": "VLPNF.PK",
+   "url": "https://www.reuters.com/markets/companies/VLPNF.PK/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T08:11:29+00:00"
+  },
+  "60": {
+   "source": "Reuters",
+   "title": "SYENSb.CHI",
+   "url": "https://www.reuters.com/markets/companies/SYENSb.CHI/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T07:53:58+00:00"
+  },
+  "61": {
+   "source": "Reuters",
+   "title": "TNIEF.PK",
+   "url": "https://www.reuters.com/markets/companies/TNIEF.PK/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T07:50:57+00:00"
+  },
+  "62": {
+   "source": "Reuters",
+   "title": "VLXgb.ASE",
+   "url": "https://www.reuters.com/markets/companies/VLXgb.ASE/key-metrics/income-statement/",
+   "desc": "",
+   "published": "2026-12-05T07:44:23+00:00"
+  },
+  "63": {
+   "source": "Reuters",
+   "title": "1FW1y.SG",
+   "url": "https://www.reuters.com/markets/companies/1FW1y.SG/all-listings/",
+   "desc": "",
+   "published": "2026-12-05T07:44:20+00:00"
+  },
+  "64": {
+   "source": "Reuters",
+   "title": "FCPT.PH",
+   "url": "https://www.reuters.com/markets/companies/FCPT.PH/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T07:43:21+00:00"
+  },
+  "65": {
+   "source": "Reuters",
+   "title": "EQFN.PK Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/EQFN.PK/stock-story/",
+   "desc": "",
+   "published": "2026-12-05T06:54:57+00:00"
+  },
+  "66": {
+   "source": "Reuters",
+   "title": "AGNCZ.OQ",
+   "url": "https://www.reuters.com/markets/companies/AGNCZ.OQ/key-metrics/financial-strength",
+   "desc": "",
+   "published": "2026-12-05T06:00:20+00:00"
+  },
+  "67": {
+   "source": "Reuters",
+   "title": "WRD.ZY",
+   "url": "https://www.reuters.com/markets/companies/WRD.ZY/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T05:46:26+00:00"
+  },
+  "68": {
+   "source": "Reuters",
+   "title": "WASH.B",
+   "url": "https://www.reuters.com/markets/companies/WASH.B/key-metrics/",
+   "desc": "",
+   "published": "2026-12-05T05:33:10+00:00"
+  },
+  "69": {
+   "source": "Reuters",
+   "title": "SBKLF.PK",
+   "url": "https://www.reuters.com/markets/companies/SBKLF.PK/key-metrics/valuation/",
+   "desc": "",
+   "published": "2026-12-05T05:30:29+00:00"
+  },
+  "70": {
+   "source": "Reuters",
+   "title": "IMPR.CD",
+   "url": "https://www.reuters.com/markets/companies/IMPR.CD/key-metrics/",
+   "desc": "",
+   "published": "2026-12-05T05:30:12+00:00"
+  },
+  "71": {
+   "source": "Reuters",
+   "title": "EMC.CHA",
+   "url": "https://www.reuters.com/markets/companies/EMC.CHA/key-metrics/income-statement/",
+   "desc": "",
+   "published": "2026-12-05T03:41:59+00:00"
+  },
+  "72": {
+   "source": "Reuters",
+   "title": "BPRN.DG",
+   "url": "https://www.reuters.com/markets/companies/BPRN.DG/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T03:15:42+00:00"
+  },
+  "73": {
+   "source": "Reuters",
+   "title": "NARA.CXX",
+   "url": "https://www.reuters.com/markets/companies/NARA.CXX/key-metrics/",
+   "desc": "",
+   "published": "2026-12-05T02:13:01+00:00"
+  },
+  "74": {
+   "source": "Reuters",
+   "title": "ZNCXF.PK",
+   "url": "https://www.reuters.com/markets/companies/ZNCXF.PK/key-metrics/financial-strength/",
+   "desc": "",
+   "published": "2026-12-05T02:10:18+00:00"
+  },
+  "75": {
+   "source": "Reuters",
+   "title": "VYLR.N",
+   "url": "https://www.reuters.com/markets/companies/VYLR.N/key-metrics/",
+   "desc": "",
+   "published": "2026-12-05T01:37:50+00:00"
+  },
+  "76": {
+   "source": "Reuters",
+   "title": "SNX.F Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/SNX.F/stock-story/",
+   "desc": "",
+   "published": "2026-12-05T01:26:04+00:00"
+  },
+  "77": {
+   "source": "Reuters",
+   "title": "NMBF.PK",
+   "url": "https://www.reuters.com/markets/companies/NMBF.PK/key-metrics/financial-strength/",
+   "desc": "",
+   "published": "2026-12-05T01:17:14+00:00"
+  },
+  "78": {
+   "source": "Reuters",
+   "title": "APNJ.D",
+   "url": "https://www.reuters.com/markets/companies/APNJ.D/key-metrics/price-and-volume/",
+   "desc": "",
+   "published": "2026-12-05T01:17:11+00:00"
+  },
+  "79": {
+   "source": "Reuters",
+   "title": "PGBHF.PK",
+   "url": "https://www.reuters.com/markets/companies/PGBHF.PK/key-metrics/financial-strength/",
+   "desc": "",
+   "published": "2026-12-05T01:16:26+00:00"
+  },
+  "80": {
+   "source": "Reuters",
+   "title": "AGL.PH",
+   "url": "https://www.reuters.com/markets/companies/AGL.PH/key-metrics/margins/",
+   "desc": "",
+   "published": "2026-12-05T01:12:25+00:00"
+  },
+  "81": {
+   "source": "Bloomberg",
+   "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+   "desc": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
+   "published": "2026-12-06T05:07:05+00:00"
+  },
+  "82": {
+   "source": "Bloomberg",
+   "title": "New Zealand PM to Also Be Acting Finance Minister as Talks Drag",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/new-zealand-pm-to-also-be-acting-finance-minister-as-talks-drag",
+   "desc": "New Zealand’s caretaker Prime Minister Christopher Luxon appointed himself acting finance minister as negotiations to form a government drag on after last month’s inconclusive election.",
+   "published": "2026-12-06T04:00:00+00:00"
+  },
+  "83": {
+   "source": "Bloomberg",
+   "title": "US Defense Chief Hegseth Urges Japan to Ramp Up Defense Spending",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-defense-chief-hegseth-urges-japan-to-ramp-up-defense-spending",
+   "desc": "US Defense Secretary Pete Hegseth on Saturday urged Japan to increase defense spending and said Tokyo should be responsible for a greater share of the burden to protect the region, as the Asian nation prepares to revise its national security strategy.",
+   "published": "2026-12-06T03:04:16+00:00"
+  },
+  "84": {
+   "source": "Bloomberg",
+   "title": "Nidal Hasan Executed in TX, Pentagon Needs $45 Billion, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-06/nidal-hasan-executed-in-tx-pentagon-needs-45-billion-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-06T02:00:50+00:00"
+  },
+  "85": {
+   "source": "Bloomberg",
+   "title": "Standard Chartered Suffers Widespread Digital Banking Outage",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/standard-chartered-suffers-widespread-digital-banking-outage",
+   "desc": "Standard Chartered Plc’s digital banking services have suffered hours-long outages affecting customers across Asia and Africa.",
+   "published": "2026-12-06T01:57:10+00:00"
+  },
+  "86": {
+   "source": "Bloomberg",
+   "title": "Shark Attack Kills Australian Surfer on New South Wales Beach",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/shark-attack-kills-australian-surfer-on-new-south-wales-beach",
+   "desc": "A surfer in his 20s has died following a shark attack off the coast of Australia’s New South Wales state.",
+   "published": "2026-12-06T01:35:32+00:00"
+  },
+  "87": {
+   "source": "Bloomberg",
+   "title": "Hasan Executed by Firing Squad, A.I. Firms Seek More Security",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-06/hasan-executed-by-firing-squad-a-i-firms-seek-more-security",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-06T01:17:05+00:00"
+  },
+  "88": {
+   "source": "Bloomberg",
+   "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+   "desc": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
+   "published": "2026-12-06T01:00:00+00:00"
+  },
+  "89": {
+   "source": "Bloomberg",
+   "title": "Nidal Hasan Executed in TX, Bitcoin Continues to Fall, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-06/nidal-hasan-executed-in-tx-bitcoin-continues-to-fall-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-06T00:28:22+00:00"
+  },
+  "90": {
+   "source": "Bloomberg",
+   "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+   "desc": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
+   "published": "2026-12-06T00:13:07+00:00"
+  },
+  "91": {
+   "source": "Bloomberg",
+   "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+   "desc": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+   "published": "2026-12-06T00:00:00+00:00"
+  },
+  "92": {
+   "source": "Bloomberg",
+   "title": "Hasan Executed by Firing Squad, Tech Firms Strengthen Security",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/hasan-executed-by-firing-squad-tech-firms-strengthen-security",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T23:26:18+00:00"
+  },
+  "93": {
+   "source": "Bloomberg",
+   "title": "Australian State Reviews Controversial $23 Billion Rail Project",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/australian-state-reviews-controversial-23-billion-rail-project",
+   "desc": "Australia’s Victoria has launched a review of a contentious A$34.5 billion ($22.7 billion) Melbourne rail project that was a cornerstone of the Labor administration ousted in last weekend’s state election.",
+   "published": "2026-12-05T23:20:36+00:00"
+  },
+  "94": {
+   "source": "Bloomberg",
+   "title": "Bloomberg Law: SCOTUS on AR-15 Bans & Gender Bias Suit (Podcast)",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/bloomberg-law-scotus-on-ar-15-bans-gender-bias-suit-podcast",
+   "desc": "Source: Bloomberg, 31:25",
+   "published": "2026-12-05T23:13:45+00:00"
+  },
+  "95": {
+   "source": "Bloomberg",
+   "title": "Nidal Hasan Executed by Firing Squad, Bitcoin Continues Drop",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/nidal-hasan-executed-by-firing-squad-bitcoin-continues-drop",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T22:26:38+00:00"
+  },
+  "96": {
+   "source": "Bloomberg",
+   "title": "Hasan Executed by Firing Squad, A.I Firms Look For More Security",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/hasan-executed-by-firing-squad-a-i-firms-look-for-more-security",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T21:19:59+00:00"
+  },
+  "97": {
+   "source": "Bloomberg",
+   "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+   "desc": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
+   "published": "2026-12-05T20:22:24+00:00"
+  },
+  "98": {
+   "source": "Bloomberg",
+   "title": "Nidal Hasan Has Been Executed, Tech Firms Strengthening Security",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/nidal-hasan-has-been-executed-tech-firms-strengthening-security",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T20:19:56+00:00"
+  },
+  "99": {
+   "source": "Bloomberg",
+   "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+   "desc": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+   "published": "2026-12-05T20:00:00+00:00"
+  },
+  "100": {
+   "source": "Bloomberg",
+   "title": "Hasan Set to be Executed, A.I. Firms Look to Strengthen Security",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/hasan-set-to-be-executed-a-i-firms-look-to-strengthen-security",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T19:22:51+00:00"
+  },
+  "101": {
+   "source": "Bloomberg",
+   "title": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+   "desc": "Anthropic PBC and OpenAI said Saturday they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half in 2027, in response to vulnerabilities discovered in current standards for the internet.",
+   "published": "2026-12-05T17:38:22+00:00"
+  },
+  "102": {
+   "source": "Bloomberg",
+   "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets",
+   "desc": "The Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer systems and steal data at speeds that would be difficult for human operators to match.",
+   "published": "2026-12-05T17:27:40+00:00"
+  },
+  "103": {
+   "source": "Bloomberg",
+   "title": "What Huang Said Behind Closed Doors, Live at Reagan National Defense Forum",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/bloomberg-this-weekend-12-05-2026-video",
+   "desc": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by former US Ambassador to EU Gordon Soldland, former US Ambassador to NATO Julianne Smith, eBay CEO Jamie Iannone, and Yorkville Ives & Co. Partner & Sr Managing Director Dan Ives. (Source: Bloomberg)",
+   "published": "2026-12-05T17:23:31+00:00"
+  },
+  "104": {
+   "source": "Bloomberg",
+   "title": "Nvidia Suffers Brutal Week Amid Huang Crisis, Bitcoin Plummets",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/nvidia-suffers-brutal-week-amid-huang-crisis-bitcoin-plummets",
+   "desc": "Source: Bloomberg, 6:02",
+   "published": "2026-12-05T17:19:58+00:00"
+  },
+  "105": {
+   "source": "Bloomberg",
+   "title": "Bloomberg This Weekend: Trump's Foreign Policy Push (Podcast)",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/bloomberg-this-weekend-trump-s-foreign-policy-push-podcast",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T17:00:05+00:00"
+  },
+  "106": {
+   "source": "Bloomberg",
+   "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+   "desc": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+   "published": "2026-12-05T16:26:55+00:00"
+  },
+  "107": {
+   "source": "Bloomberg",
+   "title": "By The Way: Headlines You May Have Missed",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+   "desc": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
+   "published": "2026-12-05T16:23:17+00:00"
+  },
+  "108": {
+   "source": "Bloomberg",
+   "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+   "desc": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.",
+   "published": "2026-12-05T16:00:06+00:00"
+  },
+  "109": {
+   "source": "Bloomberg",
+   "title": "In US Bets on Poundstretcher and Poundland, Only One Worked Out",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/in-us-bets-on-poundstretcher-and-poundland-only-one-worked-out",
+   "desc": "Yankee firms saw potential in Poundstretcher and Poundland, but only one deal is working out",
+   "published": "2026-12-05T16:00:01+00:00"
+  },
+  "110": {
+   "source": "Bloomberg",
+   "title": "Why Growing AI Adoption Raises Alarms About Privacy",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/why-growing-ai-adoption-raises-alarms-about-privacy",
+   "desc": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines — including employee emails, Microsoft Teams chats and calendars — that the tech giant plans to use to develop products and train AI models.",
+   "published": "2026-12-05T16:00:00+00:00"
+  },
+  "111": {
+   "source": "Bloomberg",
+   "title": "Huang Transcripts Released, Nvidia Delays Quarterly Report, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/huang-transcripts-released-nvidia-delays-quarterly-report-more",
+   "desc": "Source: Bloomberg, 6:23",
+   "published": "2026-12-05T15:54:44+00:00"
+  },
+  "112": {
+   "source": "Bloomberg",
+   "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
+   "desc": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming case involving deportations to third countries and the political challenges surrounding potential Supreme Court vacancies. (Source: Bloomberg)",
+   "published": "2026-12-05T15:54:36+00:00"
+  },
+  "113": {
+   "source": "Bloomberg",
+   "title": "eBay Bets on Gen Z and the Resale Market",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/ebay-bets-on-gen-z-and-the-resale-market-video",
+   "desc": "eBay CEO Jamie Iannone tells host Christina Ruffinion on Bloomberg This Weekend how younger shoppers are driving demand for secondhand clothing, luxury goods and refurbished electronics as the company expands its resale business. He discusses eBay’s investment in AI to improve search and combat fraud, its strategy to attract Gen Z shoppers and why he’s optimistic about the company’s growth despite its rejection of a takeover offer from GameStop. (Source: Bloomberg)",
+   "published": "2026-12-05T15:50:41+00:00"
+  },
+  "114": {
+   "source": "Bloomberg",
+   "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+   "desc": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)",
+   "published": "2026-12-05T15:38:35+00:00"
+  },
+  "115": {
+   "source": "Bloomberg",
+   "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+   "desc": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speaking with host David Gura they offer differing perspectives on Trump’s diplomatic approach, NATO’s security challenges and the need for clearer US policy objectives. (Source: Bloomberg)",
+   "published": "2026-12-05T15:11:25+00:00"
+  },
+  "116": {
+   "source": "Bloomberg",
+   "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+   "desc": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 200 years. Former Bridgewater chief investment strategist Rebecca Patterson discusses why sovereign wealth funds see the market differently than everyone else, and G&W CEO Michael Miller explains what it's like to run a company for owners who think in decades. (Source: Bloomberg)",
+   "published": "2026-12-05T15:03:56+00:00"
+  },
+  "117": {
+   "source": "Bloomberg",
+   "title": "Apple's First Product(RED) Collection in Years Leaves Some Fans Wanting More",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/apple-s-first-product-red-collection-in-years-leaves-some-fans-wanting-more",
+   "desc": "Bloomberg got hands-on with the new special-edition devices, which some customers say are too understated compared with earlier efforts.",
+   "published": "2026-12-05T15:00:37+00:00"
+  },
+  "118": {
+   "source": "Bloomberg",
+   "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+   "desc": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial hub. (Source: Bloomberg)",
+   "published": "2026-12-05T14:57:41+00:00"
+  },
+  "119": {
+   "source": "Bloomberg",
+   "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+   "desc": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how overlapping payment schedules, overspending and limited credit reporting can create hidden debt risks as consumers face growing financial pressures. (Source: Bloomberg)",
+   "published": "2026-12-05T14:43:32+00:00"
+  },
+  "120": {
+   "source": "Bloomberg",
+   "title": "Nvidia Suffers Brutal Week Amid Huang Crisis, Bitcoin Tanks",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/nvidia-suffers-brutal-week-amid-huang-crisis-bitcoin-tanks",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T14:20:54+00:00"
+  },
+  "121": {
+   "source": "Bloomberg",
+   "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+   "desc": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
+   "published": "2026-12-05T14:14:24+00:00"
+  },
+  "122": {
+   "source": "Bloomberg",
+   "title": "Trump Puts Chips at Center of National Security",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
+   "desc": "Joining Bloomberg This Weekend are host David Gura, on site at The Reagan National Defense Forum, and Bloomberg News White House correspondent Jeff Mason to discuss President Donald Trump’s emphasis on semiconductor chips as a national security priority, amid mounting congressional scrutiny of Nvidia CEO Jensen Huang and Commerce Secretary Howard Lutnick. They join hosts Christina Ruffini and Tim Stenovec to examine Trump’s selection of Mike Waltz as White House press secretary, his efforts to embrace Ronald Reagan’s legacy and the prospect of increased congressional oversight. (Source: Bloomberg)",
+   "published": "2026-12-05T13:55:16+00:00"
+  },
+  "123": {
+   "source": "Bloomberg",
+   "title": "Midwest Steel Hub Gets More Pollution Under Trump",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
+   "desc": "In Gary, Indiana, the city’s industrial base is a source of pride, but also of contamination. Tougher US pollution controls for steel and iron plants were set to help, but Trump officials in 2025 postponed them. Bloomberg’s Leslie Kaufman speaks to Gary residents to explain the repercussion of those delays. (Source: Bloomberg)",
+   "published": "2026-12-05T13:43:31+00:00"
+  },
+  "124": {
+   "source": "Bloomberg",
+   "title": "Bitcoin’s Security Faces a Test From New Technology",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/bitcoin-s-security-faces-a-test-from-new-technology-video",
+   "desc": "Bloomberg News senior executive editor stacy-marie ishmael tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend how advances in artificial intelligence and quantum computing are fueling fears about cryptocurrency security following Bitcoin’s sharp selloff. She explains why the threat to encryption remains theoretical, how Bitcoin’s decentralized structure complicates security upgrades and what the risks could mean for the broader financial system. (Source: Bloomberg)",
+   "published": "2026-12-05T13:31:41+00:00"
+  },
+  "125": {
+   "source": "Bloomberg",
+   "title": "Nvidia’s Legal Risks Grow as Shares Slide",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
+   "desc": "Bloomberg Intelligence’s global head of technology research, Mandeep Singh, tells hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend that Nvidia’s delayed quarterly filing and congressional testimony raise serious questions about internal controls, corporate governance and potential legal exposure. Singh explains why accounting issues and possible criminal investigations pose significant risks for investors, even as strong demand for AI chips continues to support Nvidia’s business. (Source: Bloomberg)",
+   "published": "2026-12-05T13:23:31+00:00"
+  },
+  "126": {
+   "source": "Bloomberg",
+   "title": "Trump’s Defense Vision Meets a Divided Congress",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+   "desc": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alongside Christina Ruffini and Tim Stenovec, speaks with Bloomberg’s Courtney McBride and Axios’ Hans Nichols about the political obstacles facing Trump’s spending proposal and the administration’s national security priorities. (Source: Bloomberg)",
+   "published": "2026-12-05T13:15:27+00:00"
+  },
+  "127": {
+   "source": "Bloomberg",
+   "title": "Huang Vague on Exports, Affairs in Transcripts, US Pilot Rescued",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/huang-vague-on-exports-affairs-in-transcripts-us-pilot-rescued",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T13:05:27+00:00"
+  },
+  "128": {
+   "source": "Bloomberg",
+   "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+   "desc": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies like Anthropic and OpenAI. (Source: Bloomberg)",
+   "published": "2026-12-05T13:03:02+00:00"
+  },
+  "129": {
+   "source": "Bloomberg",
+   "title": "Macro Matters: BNY’s Granet on Treasuries, Repo and Fed Policy",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/macro-matters-bny-s-granet-on-treasuries-repo-and-fed-policy",
+   "desc": "With Treasury funding markets showing signs of strain and the Federal Reserve still focused on inflation, investors are weighing how market structure and monetary policy could shape rates in 2027. Jason Granet, chief investment officer at BNY, joins Bloomberg Intelligence chief US interest rate strategist Ira Jersey to discuss these issues on this Macro Matters edition of the FICC Focus podcast. Granet explains why the Treasury market remains highly resilient despite its growing size, how repo c",
+   "published": "2026-12-05T13:00:00+00:00"
+  },
+  "130": {
+   "source": "Bloomberg",
+   "title": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/wall-street-s-bitcoin-embrace-comes-with-a-35-billion-hangover",
+   "desc": "Five years ago, Bitcoin enthusiasts were putting laser eyes on their social-media profiles and brushing up on monetary history. These days, they’re getting a crash course in cryptography. The very tech that was supposed to make the coin a refuge from the weaknesses of traditional finance has now become a source of risk in its own right.",
+   "published": "2026-12-05T12:30:07+00:00"
+  },
+  "131": {
+   "source": "Bloomberg",
+   "title": "Nvidia CEO to Testify Again Next Week, F-16 Pilot Rescued, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/nvidia-ceo-to-testify-again-next-week-f-16-pilot-rescued-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-05T11:39:24+00:00"
+  },
+  "132": {
+   "source": "Bloomberg",
+   "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+   "desc": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
+   "published": "2026-12-05T10:59:54+00:00"
+  },
+  "133": {
+   "source": "Bloomberg",
+   "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+   "desc": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
+   "published": "2026-12-05T10:35:45+00:00"
+  },
+  "134": {
+   "source": "Bloomberg",
+   "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+   "desc": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
+   "published": "2026-12-05T09:45:02+00:00"
+  },
+  "135": {
+   "source": "Bloomberg",
+   "title": "China’s New High-Speed Train Clears Tests at 400 Km per Hour",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-s-new-high-speed-train-clears-tests-at-400-km-per-hour",
+   "desc": "China has finalized its next-generation CR450 high-speed train, which is designed to operate commercially at 400 kilometers (249 miles) per hour, China Central Television reported on Saturday, citing the country’s railway operator.",
+   "published": "2026-12-05T09:12:15+00:00"
+  },
+  "136": {
+   "source": "Bloomberg",
+   "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+   "desc": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the region’s funds and plowed much of the cash into the booming AI trade in the US.",
+   "published": "2026-12-05T09:00:00+00:00"
+  },
+  "137": {
+   "source": "Bloomberg",
+   "title": "MI6 Chief Urges AI Crisis Hotlines for ‘Unprecedented Danger’",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+   "desc": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence.",
+   "published": "2026-12-05T08:45:26+00:00"
+  },
+  "138": {
+   "source": "Bloomberg",
+   "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+   "desc": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive.",
+   "published": "2026-12-05T08:22:43+00:00"
+  },
+  "139": {
+   "source": "Bloomberg",
+   "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+   "desc": "Hon Hai Precision Industry Co.’s monthly sales rose 49% from a year earlier, signaling that demand from the global artificial intelligence infrastructure buildout remained strong.",
+   "published": "2026-12-05T08:06:08+00:00"
+  },
+  "140": {
+   "source": "Bloomberg",
+   "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+   "desc": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions.",
+   "published": "2026-12-05T07:25:30+00:00"
+  },
+  "141": {
+   "source": "Bloomberg",
+   "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+   "desc": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
+   "published": "2026-12-05T06:00:00+00:00"
+  },
+  "142": {
+   "source": "Bloomberg",
+   "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
+   "desc": "SpiceJet Ltd. is suspending scheduled flights for six days starting Saturday as the cash-strapped Indian carrier seeks to stabilize its operations and shore up finances.",
+   "published": "2026-12-05T05:05:02+00:00"
+  },
+  "143": {
+   "source": "Bloomberg",
+   "title": "Report: Huang’s Answers on Megaspeed Vague, Nvidia Delays 10-Q",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-05/report-huang-s-answers-on-megaspeed-vague-nvidia-delays-10-q-mx9uwmig",
+   "desc": "Source: Bloomberg, 6:43",
+   "published": "2026-12-05T03:32:12+00:00"
+  },
+  "144": {
+   "source": "Financial Times",
+   "title": "Could Buffett have thrived in a post-American world?",
+   "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+   "desc": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+   "published": "2026-12-06T05:01:47+00:00"
+  },
+  "145": {
+   "source": "Financial Times",
+   "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+   "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+   "desc": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+   "published": "2026-12-06T05:00:15+00:00"
+  },
+  "146": {
+   "source": "Financial Times",
+   "title": "Le Pen to meet Meloni in surprise rapprochement",
+   "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
+   "desc": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
+   "published": "2026-12-06T05:00:15+00:00"
+  },
+  "147": {
+   "source": "Financial Times",
+   "title": "Wall Street prepares to pull an all-nighter on stock trading",
+   "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+   "desc": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+   "published": "2026-12-06T05:00:15+00:00"
+  },
+  "148": {
+   "source": "Financial Times",
+   "title": "China’s EV triumph hammers Germany’s once-mighty unions",
+   "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
+   "desc": "Ford’s retreat from a century of carmaking worsens the cracks in the country’s industrial model",
+   "published": "2026-12-06T05:00:15+00:00"
+  },
+  "149": {
+   "source": "Financial Times",
+   "title": "The global truth behind the ‘Sister’ TV sketch",
+   "url": "https://www.ft.com/content/c103e2cf-18ed-4bd8-b67b-1a7c26e82248?syn-25a6b1a6=1",
+   "desc": "Worldwide reaction to US comedy show skit on elderly care suggests there are many other problems to uncover",
+   "published": "2026-12-06T05:00:14+00:00"
+  },
+  "150": {
+   "source": "Financial Times",
+   "title": "The struggle for the City of London’s soul",
+   "url": "https://www.ft.com/content/20c107b1-5ea3-412a-bb24-0504aab2c93a?syn-25a6b1a6=1",
+   "desc": "It is Britain’s oldest, and arguably strangest, council. Many of its officials believe it now needs to decide what it stands for",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "151": {
+   "source": "Financial Times",
+   "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+   "url": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+   "desc": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "152": {
+   "source": "Financial Times",
+   "title": "Lessons on Neets from around the world",
+   "url": "https://www.ft.com/content/eedc8656-4ea7-4cca-984b-5801e7b16751",
+   "desc": "International approaches to young people out of work and education provide lessons — and warning signs — for the UK",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "153": {
+   "source": "Financial Times",
+   "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+   "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+   "desc": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "154": {
+   "source": "Financial Times",
+   "title": "Luxury turnarounds borrow from the bog-standard kind",
+   "url": "https://www.ft.com/content/7f23751b-fa86-41e1-826e-1092eddcef8d?syn-25a6b1a6=1",
+   "desc": "The likes of LVMH, Kering and Burberry are turning to tactics used by consumer groups such as cost cuts and asset sales",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "155": {
+   "source": "Financial Times",
+   "title": "Labour MPs in Leave-voting seats shown private polls that support Burnham’s EU push",
+   "url": "https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef?syn-25a6b1a6=1",
+   "desc": "Prime minister seeks to calm nerves over plans to rebuild relations with EU",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "156": {
+   "source": "Financial Times",
+   "title": "Can France’s biggest private equity firm preserve its independence?",
+   "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+   "desc": "Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants",
+   "published": "2026-12-06T05:00:07+00:00"
+  },
+  "157": {
+   "source": "Financial Times",
+   "title": "Chipmakers seek to reduce dependence on Nvidia",
+   "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+   "desc": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+   "published": "2026-12-06T05:00:06+00:00"
+  },
+  "158": {
+   "source": "Financial Times",
+   "title": "Mathematicians must emerge from the stages of AI grief",
+   "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+   "desc": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
+   "published": "2026-12-06T05:00:06+00:00"
+  },
+  "159": {
+   "source": "Financial Times",
+   "title": "The concert that pitted a hardline cleric against Iran’s president",
+   "url": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
+   "desc": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
+   "published": "2026-12-06T05:00:06+00:00"
+  },
+  "160": {
+   "source": "Financial Times",
+   "title": "Business schools send in the clown professors",
+   "url": "https://www.ft.com/content/db2372d1-35cd-4ece-8e43-1397e24fb900?syn-25a6b1a6=1",
+   "desc": "Experiments with clowning, performance and play are breaking down barriers and helping students develop confidence and soft skills",
+   "published": "2026-12-06T04:30:04+00:00"
+  },
+  "161": {
+   "source": "Financial Times",
+   "title": "Singapore on the hunt for energy security deals",
+   "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+   "desc": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
+   "published": "2026-12-06T03:55:19+00:00"
+  },
+  "162": {
+   "source": "Financial Times",
+   "title": "Reunite with North Korea? The ministry with an impossible job",
+   "url": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+   "desc": "As ties with its historic foe remain frozen, Seoul is being forced to confront the idea of a permanently divided peninsula",
+   "published": "2026-12-06T03:53:24+00:00"
+  },
+  "163": {
+   "source": "Financial Times",
+   "title": "Venezuelan opposition leader Machado targeted by violent protesters",
+   "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c",
+   "desc": "Government supporters pelt motorcade with stones and throw projectiles in church as formerly exiled leader pushes for elections",
+   "published": "2026-12-06T00:49:53+00:00"
+  },
+  "164": {
+   "source": "Financial Times",
+   "title": "Sunday Number 174: World Puzzle",
+   "url": "https://www.ft.com/content/c7b5438d-7dfb-4e5f-b96c-fbce53852550",
+   "desc": "",
+   "published": "2026-12-06T00:00:03+00:00"
+  },
+  "165": {
+   "source": "Financial Times",
+   "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+   "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+   "desc": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+   "published": "2026-12-05T21:31:08+00:00"
+  },
+  "166": {
+   "source": "Financial Times",
+   "title": "US military executes Fort Hood murderer by firing squad",
+   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+   "desc": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+   "published": "2026-12-05T20:04:42+00:00"
+  },
+  "167": {
+   "source": "Financial Times",
+   "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+   "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+   "desc": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
+   "published": "2026-12-05T20:00:16+00:00"
+  },
+  "168": {
+   "source": "Financial Times",
+   "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+   "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+   "desc": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+   "published": "2026-12-05T19:33:59+00:00"
+  },
+  "169": {
+   "source": "Financial Times",
+   "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+   "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+   "desc": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
+   "published": "2026-12-05T15:37:42+00:00"
+  },
+  "170": {
+   "source": "Financial Times",
+   "title": "Fans delay Manchester United match by blocking team in at training ground",
+   "url": "https://www.ft.com/content/60b8aa40-7036-4abc-bd79-b48ecc771b01?syn-25a6b1a6=1",
+   "desc": "Police say they are present at an ‘ongoing protest’ as team says game delayed due to ‘unforeseen circumstances’",
+   "published": "2026-12-05T15:06:09+00:00"
+  },
+  "171": {
+   "source": "Financial Times",
+   "title": "Five killed in separatist attack on Pakistan copper mine",
+   "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+   "desc": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick",
+   "published": "2026-12-05T12:42:45+00:00"
+  },
+  "172": {
+   "source": "Financial Times",
+   "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+   "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+   "desc": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+   "published": "2026-12-05T12:00:09+00:00"
+  },
+  "173": {
+   "source": "Financial Times",
+   "title": "US gun sales surge after Democratic sweep of midterm elections",
+   "url": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f",
+   "desc": "Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions",
+   "published": "2026-12-05T11:00:08+00:00"
+  },
+  "174": {
+   "source": "Financial Times",
+   "title": "How Buffett’s outperformance peaked and faded",
+   "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+   "desc": "Even history’s greatest investor had lean years",
+   "published": "2026-12-05T10:30:08+00:00"
+  },
+  "175": {
+   "source": "Financial Times",
+   "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+   "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+   "desc": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+   "published": "2026-12-05T09:50:43+00:00"
+  },
+  "176": {
+   "source": "Financial Times",
+   "title": "The dispute rocking Major League Baseball",
+   "url": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86?syn-25a6b1a6=1",
+   "desc": "Also in today’s newsletter: Fifa vs player power",
+   "published": "2026-12-05T09:00:08+00:00"
+  },
+  "177": {
+   "source": "The Economist",
+   "title": "Checks and Balance newsletter: Congress has stirred to life",
+   "url": "https://www.economist.com/united-states/2026/12/05/checks-and-balance-newsletter-congress-has-stirred-to-life",
+   "desc": "Charlotte Howard, our US editor, on how the past week marked a rare show of assertiveness on Capitol Hill",
+   "published": "2026-12-05T13:09:08+00:00"
+  },
+  "178": {
+   "source": "The Economist",
+   "title": "Plot Twist newsletter: How to tell the story of a city",
+   "url": "https://www.economist.com/culture/2026/12/05/plot-twist-newsletter-how-to-tell-the-story-of-a-city",
+   "desc": "Rachel Lloyd, our Deputy culture editor, explores how to capture a bustling city in vitrines and wall texts",
+   "published": "2026-12-05T12:44:10+00:00"
+  },
+  "179": {
+   "source": "The Economist",
+   "title": "The mis-education of Lauren Southern",
+   "url": "https://www.economist.com/podcasts/2026/12/05/the-mis-education-of-lauren-southern",
+   "desc": "How does a woman get radicalised into the manosphere?",
+   "published": "2026-12-05T08:59:31+00:00"
+  },
+  "180": {
+   "source": "New York Times",
+   "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+   "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+   "desc": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+   "published": "2026-12-05T13:13:49+00:00"
+  },
+  "181": {
+   "source": "New York Times",
+   "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+   "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+   "desc": "Team owners have different incentives.",
+   "published": "2026-12-05T13:00:07+00:00"
+  },
+  "182": {
+   "source": "New York Times",
+   "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+   "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+   "desc": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
+   "published": "2026-12-05T10:02:20+00:00"
+  },
+  "183": {
+   "source": "New York Times",
+   "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+   "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+   "desc": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
+   "published": "2026-12-05T10:02:06+00:00"
+  },
+  "184": {
+   "source": "New York Times",
+   "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
+   "url": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
+   "desc": "Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
+   "published": "2026-12-05T10:01:54+00:00"
+  },
+  "185": {
+   "source": "New York Times",
+   "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+   "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+   "desc": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+   "published": "2026-12-05T08:22:37+00:00"
+  },
+  "186": {
+   "source": "CNBC",
+   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+   "desc": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+   "published": "2026-12-05T21:18:36+00:00"
+  },
+  "187": {
+   "source": "CNBC",
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+   "desc": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+   "published": "2026-12-05T15:23:35+00:00"
+  },
+  "188": {
+   "source": "CNBC",
+   "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
+   "url": "https://www.cnbc.com/2026/12/05/bitcoin-drop-just-triggered-a-chart-pattern-that-portends-further-losses.html",
+   "desc": "Bitcoin’s 50-day moving average fell below its 200-day on Friday after the cryptocurrency fell below the $50k mark.",
+   "published": "2026-12-05T14:00:27+00:00"
+  },
+  "189": {
+   "source": "CNBC",
+   "title": "AI notetakers are spreading at work. The legal risks are growing",
+   "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+   "desc": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+   "published": "2026-12-05T14:00:01+00:00"
+  },
+  "190": {
+   "source": "CNBC",
+   "title": "Buy these stocks before 2026 ends, Bank of America says",
+   "url": "https://www.cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
+   "desc": "Bank of America named a slew of stocks that have plenty of upside before the quarter ends.",
+   "published": "2026-12-05T13:55:45+00:00"
+  },
+  "191": {
+   "source": "CNBC",
+   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "desc": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "published": "2026-12-05T13:54:33+00:00"
+  },
+  "192": {
+   "source": "CNBC",
+   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+   "desc": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+   "published": "2026-12-05T13:52:30+00:00"
+  },
+  "193": {
+   "source": "CNBC",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "desc": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "published": "2026-12-05T13:00:01+00:00"
+  },
+  "194": {
+   "source": "CNBC",
+   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+   "desc": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+   "published": "2026-12-05T12:00:01+00:00"
+  },
+  "195": {
+   "source": "CNBC",
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "desc": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "published": "2026-12-05T06:00:01+00:00"
+  },
+  "196": {
+   "source": "New York Post",
+   "title": "The writing is on the wall for Nvidia’s Jensen Huang after disastrous Senate showing — expect another ouster",
+   "url": "https://nypost.com/2026/12/05/business/the-writing-is-on-the-wall-for-nvidias-jensen-huang-after-disastrous-senate-showing-expect-another-ouster/",
+   "desc": "Despite Jensen Huang’s roasting on Capitol Hill this past week, his tech bro backers are wagering that Nvidia’s embattled boss may need to get bailed out again, The Post has learned.",
+   "published": "2026-12-06T03:02:18+00:00"
+  },
+  "197": {
+   "source": "New York Post",
+   "title": "Economist sends warning to homeowners who routinely tap into home equity for cash",
+   "url": "https://nypost.com/2026/12/05/business/economist-warns-homeowners-of-risky-borrowing-habit-that-could-leave-them-in-a-financial-bind/",
+   "desc": "Falling property values can shrink home equity, while refinancing at higher interest rates can increase borrowing costs.",
+   "published": "2026-12-05T19:59:04+00:00"
+  },
+  "198": {
+   "source": "New York Post",
+   "title": "British spy chief warns of AI’s ‘catastrophic risks’ and widespread cyber disruption ahead",
+   "url": "https://nypost.com/2026/12/05/world-news/british-spy-chief-warns-of-ais-catastrophic-risks-and-widespread-cyber-disruption-ahead/",
+   "desc": "In a speech at the Doha Forum, the head of the UK’s foreign intelligence agency, Blaise Metreweli, said AI is being used “to accelerate conflict, and drive mistrust” at the same time as offering “incredible life-enhancing potential.”",
+   "published": "2026-12-05T18:22:57+00:00"
+  }
+ }
+}
