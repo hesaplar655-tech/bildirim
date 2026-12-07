@@ -352,7 +352,8 @@ def main() -> int:
     tg = Telegram(os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"])
     state = load("state.json", {})
     state.setdefault("last_digest_at", (now_utc() - timedelta(hours=24)).isoformat())
-    pending = load("pending.json", [])
+    # tek kelimelik hisse kodu "haberlerini" (onceden toplanmis olanlar dahil) at
+    pending = [it for it in load("pending.json", []) if " " in it["title"]]
 
     # 0) Onceki turda yarida kalan liste parcalari varsa once onlari gonder
     flush_outbox(tg, state)
