@@ -3,7 +3,7 @@
 Her calistiginda (GitHub Actions, ~5 dakikada bir):
   1. Haber akislarini (RSS) toplar, yeni basliklari state/pending.json'a ekler.
   2. Saat 09:00 (TR) gectiyse ve bugun gonderilmediyse numarali baslik listesini Telegram'a yollar
-     ve state/digest.json'a yazar.
+     ve state/digest.json'a yazar. Sirket/yonetim/is dunyasi haberleri ayri mesajda gelir.
 
 Telegram'a yazilan numaralara Cloudflare Worker (worker/ klasoru) aninda cevap verir;
 numaralari bu dosyanin yazdigi digest.json'dan okur.
@@ -60,6 +60,80 @@ FEEDS = [
     ("New York Post", "https://nypost.com/tech/feed/"),
 ]
 SOURCE_ORDER = list(dict.fromkeys(name for name, _ in FEEDS))
+
+# ---- Sirket / yonetim / is dunyasi haberlerini ayirma (basliga bakar, yapay zeka yok) ----
+# Guclu ifadeler: tek basina yeterli.
+CORP_STRONG_RE = re.compile(
+    r"\b("
+    # yoneticiler
+    r"CEOs?|CFOs?|COOs?|CTOs?|chief executives?|chief financial officer|chairm[ae]n|chairwoman|"
+    r"executives?|execs?|founders?|co-founders?|boardroom|management|managers?|"
+    r"appoint(s|ed|ment)?|names? new|hires?|hired|hiring|shareholders?|activist investors?|"
+    r"workforce|layoffs?|lay(s|ing)? off|laid off|job cuts?|cuts? jobs|cutting jobs|"
+    # sirket hareketleri
+    r"mergers?|merge[sd]?|acquir(e|es|ed|ing)|acquisitions?|takeovers?|buyouts?|buys? out|"
+    r"buys|to buy|buying|to sell|sells|sale of|stake|bids? for|bidder|approach for|"
+    r"joint venture|JV|partners with|partnership|IPOs?|go(es|ing)? public|spin(s|ning)?[- ]?off|"
+    r"spinoff|breakup|restructur(e|es|ed|ing)|bankrupt(cy)?|Chapter 11|insolven(t|cy)|"
+    r"earnings|quarterly|profits?|margins?|revenues?|sales|guidance|dividends?|buybacks?|shares|"
+    r"valuation|valued at|startups?|start-ups?|unicorn|funding round|raises \$|recalls?|"
+    r"stores?|leasing|production deal|expand(s|ing)?|expansion|dealmak(ing|ers?)|"
+    # sirket kelimeleri
+    r"compan(y|ies)|firms?|corporate|corporations?|conglomerate|brands?|"
+    r"retailers?|automakers?|carmakers?|chipmakers?|drugmakers?|airlines?|lenders?|"
+    r"Inc|Corp|Ltd|Plc|LLC"
+    r")\b",
+    re.IGNORECASE,
+)
+# Zayif ifadeler: siyaset haberlerinde de gecer, baslikta siyaset kelimesi yoksa sayilir.
+CORP_WEAK_RE = re.compile(
+    r"\b(board|bosse?s?|ousts?|ousted|leadership|succession|successor|resign(s|ed|ation)?|"
+    r"steps? down|stepping down|employees?|staff|union|strike|business(es)?|business schools?)\b",
+    re.IGNORECASE,
+)
+POLITICS_RE = re.compile(
+    r"\b(Senate|senators?|Democrat(ic|s)?|Republicans?|Congress|lawmakers?|parliament|"
+    r"ministers?|PM|prime minister|president|opposition|secretary|government|election|coalition|"
+    r"military|war|district|police|ECB|Fed|central bank)\b",
+    re.IGNORECASE,
+)
+# Buyuk sirket adlari (buyuk/kucuk harf duyarli). Ayni zamanda gunluk kelime olan
+# adlar (Target, Arm, Sky, Wise, Delta, Visa...) yanlis eslesme yapmasin diye yok.
+COMPANY_NAMES = [
+    "Nvidia", "Apple", "Microsoft", "Alphabet", "Google", "Amazon", "Meta", "Instagram",
+    "WhatsApp", "Tesla", "SpaceX", "xAI", "OpenAI", "Anthropic", "Netflix", "Disney",
+    "Warner Bros", "HBO", "Paramount", "Comcast", "Intel", "AMD", "TSMC", "Samsung", "SK Hynix",
+    "Qualcomm", "Broadcom", "ASML", "Oracle", "Salesforce", "IBM", "Cisco", "Adobe", "Uber",
+    "Airbnb", "DoorDash", "Spotify", "Shopify", "PayPal", "Mastercard", "JPMorgan",
+    "Goldman", "Morgan Stanley", "Citigroup", "Citi", "Bank of America", "Wells Fargo",
+    "BlackRock", "Blackstone", "KKR", "Carlyle", "Berkshire", "Walmart", "Costco", "Kohl's",
+    "Macy's", "Nike", "Starbucks", "McDonald's", "Coca-Cola", "PepsiCo", "Boeing", "Airbus",
+    "Lockheed", "Northrop", "Ford", "General Motors", "Stellantis", "Toyota", "Honda",
+    "Nissan", "Volkswagen", "BMW", "Mercedes", "Ferrari", "Porsche", "BYD", "Huawei",
+    "Alibaba", "Tencent", "ByteDance", "TikTok", "Baidu", "Xiaomi", "Pfizer", "Moderna",
+    "Eli Lilly", "Novo Nordisk", "AstraZeneca", "Merck", "Johnson & Johnson", "UnitedHealth",
+    "Exxon", "Chevron", "Aramco", "Adnoc", "TotalEnergies", "Glencore", "Rio Tinto", "BHP",
+    "SoftBank", "Sony", "Nintendo", "LG", "Hyundai", "HSBC", "Barclays", "UBS",
+    "Deutsche Bank", "StanChart", "Standard Chartered", "Santander", "Unilever", "Nestle",
+    "Nestlé", "LVMH", "Hermès", "Kering", "Siemens", "Adani", "Reliance", "Tata", "Infosys",
+    "Revolut", "Stripe", "Klarna", "Palantir", "CoreWeave", "Micron", "Dell", "Snowflake",
+    "Perplexity", "Starlink", "Temu", "Shein", "Inditex", "Ikea", "IKEA", "FedEx", "Verizon",
+    "AT&T", "T-Mobile", "Vodafone", "Woolworths", "Rolls-Royce", "Ryanair", "Lufthansa",
+    "SL Green", "Kioxia", "Fortescue", "Babylist", "Transnet", "NTT",
+    # is dunyasi isimleri
+    "Musk", "Buffett", "Zuckerberg", "Bezos", "Altman", "Jensen Huang", "Dimon", "Nadella",
+    "Pichai", "Tim Cook",
+]
+COMPANY_RE = re.compile(r"(?<![\w-])(" + "|".join(re.escape(n) for n in COMPANY_NAMES) + r")(?![\w-])")
+
+
+def is_corporate(it: dict) -> bool:
+    title = it["title"].replace("’", "'")
+    if it["source"] == "The Economist" and "/business/" in it["url"]:
+        return True
+    if CORP_STRONG_RE.search(title) or COMPANY_RE.search(title):
+        return True
+    return bool(CORP_WEAK_RE.search(title)) and not POLITICS_RE.search(title)
 
 
 # ---------------------------------------------------------------- yardimcilar
@@ -164,7 +238,8 @@ def fetch_feed(source: str, url: str) -> list[dict]:
         if source == "Reuters":
             title = re.sub(r"\s+-\s+Reuters$", "", title)
             desc = ""  # Google Haberler aciklamasi sadece link icerir
-            if "Stock Price" in title or "| Reuters" in title:
+            # "7844JPY.JPx" gibi tek kelimelik hisse kodu sayfalari haber degil
+            if "Stock Price" in title or "| Reuters" in title or " " not in title:
                 continue
         pub = e.get("published_parsed") or e.get("updated_parsed")
         pub_iso = datetime(*pub[:6], tzinfo=timezone.utc).isoformat() if pub else None
@@ -222,38 +297,48 @@ def collect(state: dict, pending: list[dict]) -> list[dict]:
 def send_digest(tg: Telegram, state: dict, pending: list[dict]) -> None:
     start = datetime.fromisoformat(state["last_digest_at"]).astimezone(TR)
     end = now_utc().astimezone(TR)
-    by_source: dict[str, list[dict]] = {s: [] for s in SOURCE_ORDER}
-    for it in pending:
-        by_source.setdefault(it["source"], []).append(it)
+    corporate = [it for it in pending if is_corporate(it)]
+    general = [it for it in pending if not is_corporate(it)]
 
+    # Numaralar iki mesajda kesintisiz devam eder (genel 1..N, sirketler N+1..),
+    # boylece Telegram'a yazilan numara hangi mesajdan olursa olsun bulunur.
     numbered: dict[str, dict] = {}
-    lines = [
-        f"📰 Haber listesi · {end:%d.%m.%Y %H:%M}",
-        f"{start:%d.%m %H:%M} → {end:%d.%m %H:%M} arası · {len(pending)} haber",
-        "",
-    ]
     n = 0
-    for source in SOURCE_ORDER:
-        group = sorted(by_source.get(source, []), key=lambda x: x["published"] or "", reverse=True)
-        if not group:
-            continue
-        lines.append(f"━━ {source} ({len(group)}) ━━")
-        for it in group:
-            n += 1
-            numbered[str(n)] = it
-            lines.append(f"{n}. {it['title']}")
-        lines.append("")
-    if n == 0:
-        lines.append("Bu aralıkta yeni haber yok.")
-    else:
-        lines.append("Haberi okumak için numarasını yaz (örn: 5 ya da 3 12 40).")
+
+    def section(items: list[dict]) -> list[str]:
+        nonlocal n
+        by_source: dict[str, list[dict]] = {s: [] for s in SOURCE_ORDER}
+        for it in items:
+            by_source.setdefault(it["source"], []).append(it)
+        out = []
+        for source, group in by_source.items():
+            if not group:
+                continue
+            group.sort(key=lambda x: x["published"] or "", reverse=True)
+            out.append(f"━━ {source} ({len(group)}) ━━")
+            for it in group:
+                n += 1
+                numbered[str(n)] = it
+                out.append(f"{n}. {it['title']}")
+            out.append("")
+        return out
+
+    span = f"{start:%d.%m %H:%M} → {end:%d.%m %H:%M} arası"
+    general_lines = [f"📰 Haber listesi · {end:%d.%m.%Y %H:%M}", f"{span} · {len(general)} haber", ""]
+    general_lines += section(general) or ["Bu aralıkta yeni haber yok.", ""]
+    corp_lines = [f"🏢 Şirketler & Yönetim · {end:%d.%m.%Y %H:%M}", f"{span} · {len(corporate)} haber", ""]
+    corp_lines += section(corporate) or ["Bu aralıkta şirket/yönetim haberi yok.", ""]
+    if n:
+        corp_lines.append("Haberi okumak için numarasını yaz (örn: 5 ya da 3 12 40).")
 
     # Once listeyi ve durumu kaydet, sonra gonder: gonderim yarida kalirsa
     # kalan parcalar sonraki turda yollanir, liste bastan tekrar gitmez.
     save("digest.json", {"sent_at": end.isoformat(), "items": numbered})
     state["last_digest_at"] = now_utc().isoformat()
     state["last_digest_date"] = end.date().isoformat()
-    state["outbox"] = (state.get("outbox") or []) + chunks("\n".join(lines))
+    state["outbox"] = (
+        (state.get("outbox") or []) + chunks("\n".join(general_lines)) + chunks("\n".join(corp_lines))
+    )
     pending.clear()
     save("state.json", state)
     save("pending.json", pending)
