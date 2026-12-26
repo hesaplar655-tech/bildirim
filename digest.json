@@ -1,0 +1,733 @@
+{
+ "sent_at": "2026-12-26T09:00:29.325558+03:00",
+ "items": {
+  "1": {
+   "source": "Reuters",
+   "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+   "url": "https://www.reuters.com/business/aerospace-defense/south-korea-begin-work-nuclear-powered-submarine-seeks-us-fuel-2026-12-26/",
+   "desc": "",
+   "published": "2026-12-26T04:22:00+00:00"
+  },
+  "2": {
+   "source": "Reuters",
+   "title": "Ecuador landslides triggered by heavy rains kill 17",
+   "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/",
+   "desc": "",
+   "published": "2026-12-26T01:53:11+00:00"
+  },
+  "3": {
+   "source": "Reuters",
+   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+   "url": "https://www.reuters.com/business/retail-consumer/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry-2026-12-26/",
+   "desc": "",
+   "published": "2026-12-26T01:02:09+00:00"
+  },
+  "4": {
+   "source": "Reuters",
+   "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+   "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T22:15:55+00:00"
+  },
+  "5": {
+   "source": "Reuters",
+   "title": "About (9242.J3)",
+   "url": "https://www.reuters.com/markets/companies/9242.J3/profile/",
+   "desc": "",
+   "published": "2026-12-25T19:40:03+00:00"
+  },
+  "6": {
+   "source": "Reuters",
+   "title": "Russian government says new equipment at oil plants will boost fuel supply",
+   "url": "https://www.reuters.com/business/energy/russian-government-says-new-equipment-oil-plants-will-boost-fuel-supply-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T13:41:43+00:00"
+  },
+  "7": {
+   "source": "Reuters",
+   "title": "Price and Volume",
+   "url": "https://www.reuters.com/markets/companies/9068.JAX/key-metrics/price-and-volume",
+   "desc": "",
+   "published": "2026-12-25T11:50:27+00:00"
+  },
+  "8": {
+   "source": "Reuters",
+   "title": "Finland's president says object shot down in Finland was a Russian cruise missile",
+   "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T10:59:46+00:00"
+  },
+  "9": {
+   "source": "Reuters",
+   "title": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis'",
+   "url": "https://www.reuters.com/business/energy/kyrgyzstan-curbs-economic-activity-power-use-tackle-fuel-crisis-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T08:40:47+00:00"
+  },
+  "10": {
+   "source": "Reuters",
+   "title": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit",
+   "url": "https://www.reuters.com/business/energy/japans-eneos-conducts-unplanned-shutdown-of-negishi-crude-distillation-unit-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T07:12:07+00:00"
+  },
+  "11": {
+   "source": "Bloomberg",
+   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+   "desc": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
+   "published": "2026-12-26T04:13:19+00:00"
+  },
+  "12": {
+   "source": "Bloomberg",
+   "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+   "desc": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday.",
+   "published": "2026-12-26T03:58:43+00:00"
+  },
+  "13": {
+   "source": "Bloomberg",
+   "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+   "desc": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama cited Prime Minister Anwar Ibrahim as saying.",
+   "published": "2026-12-26T03:42:02+00:00"
+  },
+  "14": {
+   "source": "Bloomberg",
+   "title": "New Zealand Fires Raze Homes, Displace Hundreds in South Island",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/new-zealand-fires-raze-homes-displace-hundreds-in-south-island",
+   "desc": "Wildfires have destroyed homes and forced hundreds of people to evacuate in New Zealand’s South Island as they burn through thousands of hectares.",
+   "published": "2026-12-26T02:16:07+00:00"
+  },
+  "15": {
+   "source": "Bloomberg",
+   "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+   "desc": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
+   "published": "2026-12-26T01:32:40+00:00"
+  },
+  "16": {
+   "source": "Bloomberg",
+   "title": "Finland: Russia Violated Airspace, Crimea Bridge Reopens, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopens-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T23:50:50+00:00"
+  },
+  "17": {
+   "source": "Bloomberg",
+   "title": "Helsinki: Russia Violated Airspace, Crimea Bridge Reopened, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/helsinki-russia-violated-airspace-crimea-bridge-reopened-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T22:54:37+00:00"
+  },
+  "18": {
+   "source": "Bloomberg",
+   "title": "Charley Ellis on the Power of Compounding",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+   "desc": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management. (Source: Bloomberg)",
+   "published": "2026-12-25T22:01:32+00:00"
+  },
+  "19": {
+   "source": "Bloomberg",
+   "title": "Finland: Russia Violated Airspace, Crimea Bridge Reopened, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-russia-violated-airspace-crimea-bridge-reopened-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T21:58:13+00:00"
+  },
+  "20": {
+   "source": "Bloomberg",
+   "title": "Finn Suspects Russia Air Violation, Crimea Bridge Reopens, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finn-suspects-russia-air-violation-crimea-bridge-reopens-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T21:04:13+00:00"
+  },
+  "21": {
+   "source": "Bloomberg",
+   "title": "Crimea Bridge Reopens, Finland: Missile Likely Russian, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/crimea-bridge-reopens-finland-missile-likely-russian-more-my3f3688",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T20:02:29+00:00"
+  },
+  "22": {
+   "source": "Bloomberg",
+   "title": "Crimea Bridge Reopens, Finland Missile 'Likely' Russian, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/crimea-bridge-reopens-finland-missile-likely-russian-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T19:05:57+00:00"
+  },
+  "23": {
+   "source": "Bloomberg",
+   "title": "Finland: Missile 'Likely' Russian, Crimea Bridge Reopens, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-missile-likely-russian-crimea-bridge-reopens-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T18:01:44+00:00"
+  },
+  "24": {
+   "source": "Bloomberg",
+   "title": "Finland Downs Missile, Crimea Bridge Reopens, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-missile-crimea-bridge-reopens-more",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T17:02:18+00:00"
+  },
+  "25": {
+   "source": "Bloomberg",
+   "title": "Bloomberg Hot Pursuit! Corvette Chief Vehicle Engineer (Podcast)",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/bloomberg-hot-pursuit-corvette-chief-vehicle-engineer-podcast",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T16:10:40+00:00"
+  },
+  "26": {
+   "source": "Bloomberg",
+   "title": "Finland Downs Russian Missile, Trinidad & Tobago Backs Off Cuba",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-russian-missile-trinidad-tobago-backs-off-cuba",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T16:09:43+00:00"
+  },
+  "27": {
+   "source": "Bloomberg",
+   "title": "Finland Downs Suspected Russian Missile, Trump to Sign Chip Bill",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T14:45:57+00:00"
+  },
+  "28": {
+   "source": "Bloomberg",
+   "title": "Finland Shot Down Likely Russian Missile, US-Ukraine Air Defense",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-us-ukraine-air-defense",
+   "desc": "Source: Bloomberg, 5:07",
+   "published": "2026-12-25T13:45:09+00:00"
+  },
+  "29": {
+   "source": "Bloomberg",
+   "title": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-likely-russian-missile-trump-to-sign-chip-bill",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T12:36:22+00:00"
+  },
+  "30": {
+   "source": "Bloomberg",
+   "title": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-crimea-bridge-opens",
+   "desc": "Source: Bloomberg, 0:00",
+   "published": "2026-12-25T11:43:40+00:00"
+  },
+  "31": {
+   "source": "Bloomberg",
+   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+   "desc": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
+   "published": "2026-12-25T11:06:16+00:00"
+  },
+  "32": {
+   "source": "Bloomberg",
+   "title": "Stubb Says Finland Shot Down a Likely Russian Missile This Week",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+   "desc": "Finland said the unmanned missile its airforce shot down in its airspace on Wednesday was “highly likely” Russian.",
+   "published": "2026-12-25T10:58:42+00:00"
+  },
+  "33": {
+   "source": "Bloomberg",
+   "title": "Trump to Sign Chip Export Bill, Cuba 'Ready' for US Action, More",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-cuba-ready-for-us-action-more",
+   "desc": "Source: Bloomberg, 4:35",
+   "published": "2026-12-25T10:31:20+00:00"
+  },
+  "34": {
+   "source": "Bloomberg",
+   "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+   "desc": "Eleven Madison Park was featured in The World’s 50 Best Restaurants list in past years, but it was Shake Shack that kept the restaurant afloat years prior. On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about how the fast food chain saved the fine dining restaurant that he had previously owned. (Source: Bloomberg)",
+   "published": "2026-12-25T10:20:18+00:00"
+  },
+  "35": {
+   "source": "Bloomberg",
+   "title": "Danny Meyer on What it Takes to Scale a Restaurant",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-what-it-takes-to-scale-a-restaurant-video",
+   "desc": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he's had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs of his career in hospitality in his new book What Could Possibly Go Right?: The Essential Journey to Scale an Enduring Culture and we talk to him today about what it takes to survive and thrive as a restaurant owner in New York City. We also discuss the Great Recession's effect on NYC dining, how he sources ingredients for Shake Shack's international locations, and the interview questions he asks potential hires at his restaurants. (Source: Bloomberg)",
+   "published": "2026-12-25T09:13:02+00:00"
+  },
+  "36": {
+   "source": "Bloomberg",
+   "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+   "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+   "desc": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs of his career in hospitality in his new book, What Could Possibly Go Right?: The Essential Journey to Scale an Enduring Culture. On this episode, we talk to him about what it takes to survive and thrive as a restaurant own",
+   "published": "2026-12-25T09:00:00+00:00"
+  },
+  "37": {
+   "source": "Bloomberg",
+   "title": "Sundaram-Clayton Director Quits Over Widening TVS Family Feud",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/sundaram-clayton-director-quits-over-widening-tvs-family-feud",
+   "desc": "A director at Sundaram-Clayton Ltd. resigned citing persistent differences among the company’s founders, in a sign that a feud within one of India’s wealthiest motorcycle dynasties is spilling into its corporate affairs.",
+   "published": "2026-12-25T08:57:29+00:00"
+  },
+  "38": {
+   "source": "Bloomberg",
+   "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+   "desc": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
+   "published": "2026-12-25T08:04:38+00:00"
+  },
+  "39": {
+   "source": "Financial Times",
+   "title": "The Iranian women defying singing ban",
+   "url": "https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c",
+   "desc": "A new generation of female singers is challenging restrictions on artistic freedom",
+   "published": "2026-12-26T05:00:29+00:00"
+  },
+  "40": {
+   "source": "Financial Times",
+   "title": "Long queue times for UK travellers at German airports spark claims of treaty breach",
+   "url": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
+   "desc": "Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before",
+   "published": "2026-12-26T05:00:29+00:00"
+  },
+  "41": {
+   "source": "Financial Times",
+   "title": "Anti-fox hunting MP attacked by fox",
+   "url": "https://www.ft.com/content/415345c1-1b64-4086-8c7e-31fe4fdd7f81?syn-25a6b1a6=1",
+   "desc": "Lib Dem Andrew George was prominent in successful campaign to ban hunting with dogs in 2004",
+   "published": "2026-12-26T05:00:29+00:00"
+  },
+  "42": {
+   "source": "Financial Times",
+   "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+   "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+   "desc": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  "43": {
+   "source": "Financial Times",
+   "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+   "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+   "desc": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  "44": {
+   "source": "Financial Times",
+   "title": "Why Pope Francis’s crusade against the Devil is a bestseller",
+   "url": "https://www.ft.com/content/cf22a407-a007-43e8-bcce-80b6bd49dce3",
+   "desc": "The late pontiff’s private diary has become a literary hit in an age of metaphysical anxiety and religious revival",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  "45": {
+   "source": "Financial Times",
+   "title": "China on course for $300bn tax record after crackdown on wealthy",
+   "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+   "desc": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  "46": {
+   "source": "Financial Times",
+   "title": "Stop checking your phone and embrace Twixtmas",
+   "url": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+   "desc": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  "47": {
+   "source": "Financial Times",
+   "title": "Foreign universities step up India campus openings",
+   "url": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1",
+   "desc": "Push comes as institutions in the UK and US experience sharp falls in student recruitment from abroad",
+   "published": "2026-12-26T05:00:19+00:00"
+  },
+  "48": {
+   "source": "Financial Times",
+   "title": "Four exhibitions worth travelling for",
+   "url": "https://www.ft.com/content/9c62a28c-c9cb-4f8d-9207-da6a084f9689",
+   "desc": "Plus, where to stay while you’re there",
+   "published": "2026-12-26T05:00:19+00:00"
+  },
+  "49": {
+   "source": "Financial Times",
+   "title": "China dominates DR Congo mining despite US drive for share of spoils",
+   "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+   "desc": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+   "published": "2026-12-26T05:00:19+00:00"
+  },
+  "50": {
+   "source": "Financial Times",
+   "title": "Rembrandt’s Lions, Morgan Library — a virtuoso of miniatures",
+   "url": "https://www.ft.com/content/531769ca-7d39-4f9c-998a-fd81a191e7b6",
+   "desc": "This New York show of nearly 100 works — most so small you need a magnifying glass — situates the artist in an Amsterdam teeming with newcomers",
+   "published": "2026-12-26T05:00:19+00:00"
+  },
+  "51": {
+   "source": "Financial Times",
+   "title": "The best niche property sites to surf on Boxing Day",
+   "url": "https://www.ft.com/content/49082246-2d82-4b8a-a06d-a1198691cccc",
+   "desc": "It’s the busiest home window-shopping day of the year; time to dive down some delightfully unexpected rabbit holes",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "52": {
+   "source": "Financial Times",
+   "title": "Dune — how Frank Herbert built a whole new world",
+   "url": "https://www.ft.com/content/e84b84ce-0d74-4d12-8998-995b57e706ed",
+   "desc": "In his 1965 novel, the American sci-fi author drew on cultures and histories profoundly different from his own. Could writers do the same today?",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "53": {
+   "source": "Financial Times",
+   "title": "When do you call time on a party?",
+   "url": "https://www.ft.com/content/d52d37ee-7c19-45f9-b6b8-ef3ebbe52c53?syn-25a6b1a6=1",
+   "desc": "In the wellness era, ‘Please leave by 9’ is the new ‘It’s always gin o’clock somewhere’",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "54": {
+   "source": "Financial Times",
+   "title": "The noisiest London Underground journeys, measured",
+   "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
+   "desc": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "55": {
+   "source": "Financial Times",
+   "title": "Mexico’s drive to build a chip sector on back of AI boom",
+   "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+   "desc": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "56": {
+   "source": "Financial Times",
+   "title": "The designer bags reimagined for the rodeo",
+   "url": "https://www.ft.com/content/43d78a2f-876c-42df-8603-87ea2c1f6244",
+   "desc": "Texas-based Leatherandvodka has built a cult following for its Western-style makeovers of Louis Vuitton and Chanel designs, but the upcycling trend has put lawyers on alert",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "57": {
+   "source": "Financial Times",
+   "title": "Luxury yachts prove no safe harbour from cyber attack",
+   "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+   "desc": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "58": {
+   "source": "Financial Times",
+   "title": "How St Moritz became a mecca for motorheads",
+   "url": "https://www.ft.com/content/861c5e19-0e2e-487d-bd1e-9159f47e75b5",
+   "desc": "Everyone wants a slice of The Ice",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "59": {
+   "source": "Financial Times",
+   "title": "Year in a word: Super El Niño",
+   "url": "https://www.ft.com/content/65a3f8f4-7419-40f4-bf35-0cf1483f64c3?syn-25a6b1a6=1",
+   "desc": "It has been an exceptional climate event and it hasn’t peaked yet",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "60": {
+   "source": "Financial Times",
+   "title": "The wild year in the world’s hottest stock market",
+   "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+   "desc": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+   "published": "2026-12-26T02:00:09+00:00"
+  },
+  "61": {
+   "source": "Financial Times",
+   "title": "The disappearing languages of China",
+   "url": "https://www.ft.com/content/c19a55b2-46ad-4478-9f5a-3d40803d5b23?syn-25a6b1a6=1",
+   "desc": "As Beijing promotes Mandarin, other voices are growing weaker. Edward White visits Naxi country in the south-west to observe one culture’s fight for survival",
+   "published": "2026-12-26T02:00:09+00:00"
+  },
+  "62": {
+   "source": "Financial Times",
+   "title": "Mini Crossword Boxing Day",
+   "url": "https://www.ft.com/content/41324a73-30ea-4a28-abd0-91fefc1dc86e",
+   "desc": "",
+   "published": "2026-12-26T00:02:08+00:00"
+  },
+  "63": {
+   "source": "Financial Times",
+   "title": "FT Crossword: Polymath number 1,419",
+   "url": "https://www.ft.com/content/7661568d-9af6-4f54-8f28-65b04502c8c3",
+   "desc": "",
+   "published": "2026-12-26T00:01:08+00:00"
+  },
+  "64": {
+   "source": "Financial Times",
+   "title": "FT Crossword: Number 18,569",
+   "url": "https://www.ft.com/content/057e3599-2b2a-4d25-ab92-88f59b5e9f52",
+   "desc": "",
+   "published": "2026-12-26T00:00:08+00:00"
+  },
+  "65": {
+   "source": "Financial Times",
+   "title": "Finland says downed object was probably a Russian cruise missile",
+   "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+   "desc": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
+   "published": "2026-12-25T18:54:11+00:00"
+  },
+  "66": {
+   "source": "Financial Times",
+   "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+   "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+   "desc": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+   "published": "2026-12-25T14:00:08+00:00"
+  },
+  "67": {
+   "source": "The Economist",
+   "title": "How fast do you lose fitness?",
+   "url": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+   "desc": "Gym rats seem to have it better than cardio nuts",
+   "published": "2026-12-25T10:21:45+00:00"
+  },
+  "68": {
+   "source": "New York Times",
+   "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+   "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+   "desc": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+   "published": "2026-12-26T05:01:08+00:00"
+  },
+  "69": {
+   "source": "New York Times",
+   "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+   "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "desc": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+   "published": "2026-12-25T15:34:32+00:00"
+  },
+  "70": {
+   "source": "New York Times",
+   "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+   "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "desc": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+   "published": "2026-12-25T14:52:59+00:00"
+  },
+  "71": {
+   "source": "New York Times",
+   "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+   "url": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+   "desc": "“You shouldn’t overbeat scrambled eggs.”",
+   "published": "2026-12-25T11:00:15+00:00"
+  },
+  "72": {
+   "source": "New York Times",
+   "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+   "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+   "desc": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
+   "published": "2026-12-25T10:00:48+00:00"
+  },
+  "73": {
+   "source": "CNBC",
+   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "desc": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "published": "2026-12-25T12:00:01+00:00"
+  },
+  "74": {
+   "source": "New York Post",
+   "title": "Trump issues 100% tariff on imports of coal used in steelmaking for ‘additional National Security’",
+   "url": "https://nypost.com/2026/12/25/business/trump-issues-100-tariff-on-imports-of-coal-used-in-steelmaking-for-additional-national-security/",
+   "desc": "President Donald Trump issued a 100% tariff on anthracite coal imports, citing national security concerns to protect Pennsylvania's mining sector.",
+   "published": "2026-12-25T22:21:13+00:00"
+  },
+  "75": {
+   "source": "New York Post",
+   "title": "Americans can get up to $20K for home improvements as states revive energy rebates: Here’s who qualifies",
+   "url": "https://nypost.com/2026/12/25/business/americans-can-get-up-to-20k-for-home-improvements-as-states-revive-energy-rebates-heres-who-qualifies/",
+   "desc": "The financial relief comes as households across the Northeast brace for a nearly 70% spike in heating oil bills this winter.",
+   "published": "2026-12-25T21:17:22+00:00"
+  },
+  "76": {
+   "source": "New York Post",
+   "title": "Longtime Hawaiian restaurant and bar closing in California’s iconic Japantown after nearly 24-year run",
+   "url": "https://nypost.com/2026/12/25/business/san-jose-hawaiian-food-staple-closing-after-24-year-run/",
+   "desc": "A staple of San Jose’s Japantown known for its generous Hawaiian-style plate lunches, Spam musubi and tropical cocktails, announced on Instagram that its final day of service will be Dec. 31.",
+   "published": "2026-12-25T19:12:06+00:00"
+  },
+  "77": {
+   "source": "New York Post",
+   "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%: report",
+   "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
+   "desc": "A three-carat stone from a lab carries a median retail price tag of just $2,400 — compared with $52,500 for comparable diamond pulled from the earth.",
+   "published": "2026-12-25T17:51:59+00:00"
+  },
+  "78": {
+   "source": "New York Post",
+   "title": "Popular frozen raw cat food recalled in 17 states and DC over salmonella risk",
+   "url": "https://nypost.com/2026/12/25/business/frozen-raw-cat-food-like-a-lion-recalled-in-17-states-and-dc-over-salmonella-risk/",
+   "desc": "No illnesses have been reported, but consumers are urged to stop feeding the affected Rawr Chicken Eats product to their cats",
+   "published": "2026-12-25T16:39:44+00:00"
+  },
+  "79": {
+   "source": "New York Post",
+   "title": "Wealthy Texans eye Florida’s luxury real estate market after Democrats seize statewide offices",
+   "url": "https://nypost.com/2026/12/25/business/wealthy-texans-eye-floridas-luxury-real-estate-market-after-democrats-seize-statewide-offices/",
+   "desc": "Miami-based developer Mast Capital has seen an uptick in interest from deep-pocketed Lone Star State residents.",
+   "published": "2026-12-25T16:33:16+00:00"
+  },
+  "80": {
+   "source": "New York Post",
+   "title": "Beloved supermarket Pathmark stages comeback with returns to 12 locations in 3 states — including NJ",
+   "url": "https://nypost.com/2026/12/25/business/pathmark-supermarkets-opening-locations-in-new-jersey/",
+   "desc": "A dozen former Save A Lot supermarkets across New Jersey, Pennsylvania and Delaware are being converted into Pathmark Daily stores.",
+   "published": "2026-12-25T16:09:37+00:00"
+  },
+  "81": {
+   "source": "New York Post",
+   "title": "Oprah’s lifestyle publication says goodbye after 26 years as staffers are promised $20K parting bonuses",
+   "url": "https://nypost.com/2026/12/25/media/oprahs-lifestyle-publication-says-goodbye-after-26-years-as-staffers-are-promised-20k-parting-bonuses/",
+   "desc": "The billionaire media mogul has promised to dig into her own pockets to soften the blow for soon-to-be-unemployed staffers.",
+   "published": "2026-12-25T15:59:11+00:00"
+  },
+  "82": {
+   "source": "New York Post",
+   "title": "Silicon Valley’s newest retail job comes with a jaw-dropping $423K payday",
+   "url": "https://nypost.com/business/openai-offers-423k-salary-for-retail-executive-ahead-of-jony-ive-hardware-launch/",
+   "desc": "The company is already looking beyond its California headquarters.",
+   "published": "2026-12-25T15:00:00+00:00"
+  },
+  "83": {
+   "source": "New York Post",
+   "title": "Emboldened Gov. Hochul vows to take on trial lawyers, overhaul costly Scaffold Law to lower costs: ‘I like to fight’",
+   "url": "https://nypost.com/2026/12/25/us-news/emboldened-hochul-vows-to-take-on-trial-lawyers-overhaul-costly-scaffold-law/",
+   "desc": "Gov. Kathy Hochul vowed to help lower New York's high building costs by waging a campaign to overhaul New York's much -maligned Scaffold Law during the 2027 legislative session.",
+   "published": "2026-12-25T11:00:00+00:00"
+  },
+  "84": {
+   "source": "Reuters",
+   "title": "3231g.LU Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/3231g.LU/stock-story/",
+   "desc": "",
+   "published": "2026-12-25T21:47:07+00:00"
+  },
+  "85": {
+   "source": "Reuters",
+   "title": "Is MMEX Resources Corp profitable?",
+   "url": "https://www.reuters.com/markets/companies/MMEX.PK/analytics/",
+   "desc": "",
+   "published": "2026-12-25T20:23:58+00:00"
+  },
+  "86": {
+   "source": "Reuters",
+   "title": "AACEY.PK Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/AACEY.PK/stock-story/",
+   "desc": "",
+   "published": "2026-12-25T18:44:02+00:00"
+  },
+  "87": {
+   "source": "Reuters",
+   "title": "6770g.LU Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/6770g.LU/stock-story/",
+   "desc": "",
+   "published": "2026-12-25T14:39:19+00:00"
+  },
+  "88": {
+   "source": "Reuters",
+   "title": "CDs make unlikely comeback as Gen Z buys music it may never play",
+   "url": "https://www.reuters.com/business/media-telecom/cds-make-unlikely-comeback-gen-z-buys-music-it-may-never-play-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T11:03:43+00:00"
+  },
+  "89": {
+   "source": "Reuters",
+   "title": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027",
+   "url": "https://www.reuters.com/business/energy/india-extends-order-tata-powers-mundra-plant-run-full-capacity-until-may-2027-2026-12-25/",
+   "desc": "",
+   "published": "2026-12-25T07:14:35+00:00"
+  },
+  "90": {
+   "source": "Reuters",
+   "title": "CAII.OQ Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/CAII.OQ/stock-story/",
+   "desc": "",
+   "published": "2026-12-25T02:04:54+00:00"
+  },
+  "91": {
+   "source": "Reuters",
+   "title": "2357g.LU Stock Analysis: Prediction, Earnings, Dividend",
+   "url": "https://www.reuters.com/markets/companies/2357g.LU/stock-story/",
+   "desc": "",
+   "published": "2026-12-25T00:04:20+00:00"
+  },
+  "92": {
+   "source": "Bloomberg",
+   "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+   "desc": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+   "published": "2026-12-26T00:01:00+00:00"
+  },
+  "93": {
+   "source": "Bloomberg",
+   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+   "desc": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people over-estimate their own talents, and the power of long-horizon discipline and compounding over active management. (Source: Bloomberg)",
+   "published": "2026-12-25T22:13:06+00:00"
+  },
+  "94": {
+   "source": "Bloomberg",
+   "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+   "desc": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss the critical role strategic oil reserves have played in keeping prices in check. (Source: Bloomberg)",
+   "published": "2026-12-25T11:10:06+00:00"
+  },
+  "95": {
+   "source": "Bloomberg",
+   "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+   "desc": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
+   "published": "2026-12-25T10:41:03+00:00"
+  },
+  "96": {
+   "source": "Bloomberg",
+   "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+   "desc": "A conversation with the founder of Union Square Hospitality Group.",
+   "published": "2026-12-25T09:00:27+00:00"
+  },
+  "97": {
+   "source": "Financial Times",
+   "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+   "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+   "desc": "Fintechs have been battling to combat financial crime after winning millions of customers",
+   "published": "2026-12-26T05:00:20+00:00"
+  },
+  "98": {
+   "source": "Financial Times",
+   "title": "Amazon falls further behind Starlink in satellite internet race",
+   "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+   "desc": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+   "published": "2026-12-26T05:00:10+00:00"
+  },
+  "99": {
+   "source": "Financial Times",
+   "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "desc": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+   "published": "2026-12-25T11:00:08+00:00"
+  },
+  "100": {
+   "source": "New York Times",
+   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+   "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "desc": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+   "published": "2026-12-25T10:01:22+00:00"
+  },
+  "101": {
+   "source": "New York Times",
+   "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+   "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+   "desc": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+   "published": "2026-12-25T10:00:54+00:00"
+  },
+  "102": {
+   "source": "New York Times",
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "desc": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "published": "2026-12-25T10:00:50+00:00"
+  },
+  "103": {
+   "source": "New York Times",
+   "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+   "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "desc": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+   "published": "2026-12-25T10:00:17+00:00"
+  },
+  "104": {
+   "source": "New York Post",
+   "title": "Iran war forces airlines to fly 46 million extra miles — as jet fuel costs soar by $120B: report",
+   "url": "https://nypost.com/2026/12/25/business/iran-war-forces-airlines-to-fly-46-million-extra-miles-as-fuel-costs-soar-by-120b-report/",
+   "desc": "Commercial flights bound for or passing through the Persian Gulf traveled an average of 100 extra miles apiece between March and October.",
+   "published": "2026-12-25T19:00:49+00:00"
+  }
+ }
+}
